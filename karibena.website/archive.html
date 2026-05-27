@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archive — KARIBEÑA</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/archive.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700;1,900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="index.html" class="logo">KARIB<span class="logo-e">E</span>ÑA<span class="logo-star">✶</span></a>
+        <div class="tagline">African Diasporic<br>Cultural Newsroom<br><em>Telling Our Stories.</em></div>
+      </div>
+      <nav class="main-nav">
+        <a href="stories.html">Stories</a>
+        <a href="archive.html" class="active">Archive</a>
+        <a href="communities.html">Communities</a>
+        <a href="events.html">Events</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="header-right">
+        <button class="btn-icon" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="index.html#support" class="btn-support">Support Us</a>
+        <button class="btn-icon btn-menu" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="page-header-inner">
+        <span class="page-kicker">Community Memory</span>
+        <h1 class="page-title">The<br>Archive</h1>
+        <p class="page-desc">Photos, flyers, posters, music, menus, social clubs, family albums, and oral histories from our communities.</p>
+      </div>
+    </div>
+
+    <div class="archive-filters">
+      <div class="af-inner">
+        <span class="af-label">Browse by:</span>
+        <!-- Edit: filter categories — update JS to match if you add new ones -->
+        <button class="af-btn active" data-filter="all">All</button>
+        <button class="af-btn" data-filter="photos">Photos</button>
+        <button class="af-btn" data-filter="flyers">Flyers</button>
+        <button class="af-btn" data-filter="oral">Oral Histories</button>
+        <button class="af-btn" data-filter="menus">Menus</button>
+        <button class="af-btn" data-filter="clubs">Social Clubs</button>
+        <button class="af-btn" data-filter="music">Music Scenes</button>
+        <button class="af-btn" data-filter="botanica">Botanicas</button>
+        <button class="af-btn" data-filter="family">Family Albums</button>
+        <button class="af-btn" data-filter="events">Community Events</button>
+      </div>
+    </div>
+
+    <div class="page-content archive-content">
+
+      <!-- Archive grid -->
+      <div class="archive-grid" id="archive-grid">
+
+        <!-- Each item: Edit type, title, date, community, description -->
+        <!-- Duplicate this block to add more archive entries -->
+
+        <div class="archive-item" data-type="photos">
+          <div class="ai-img-wrap">
+            <!-- Replace: <img src="images/archive/photo-001.jpg" alt="description"> -->
+            <div class="ai-img-placeholder ai-tone-1"></div>
+            <span class="ai-type-badge">Photos</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">Dominican Philadelphia</span>
+              <span class="ai-date">c. 1985</span>
+            </div>
+            <h3>Summer in North Philly</h3>
+            <p>Fire hydrant days, block parties, and family life on the streets of North Philadelphia.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="flyers">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-2"></div>
+            <span class="ai-type-badge">Flyers</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">New York City</span>
+              <span class="ai-date">c. 1975</span>
+            </div>
+            <h3>Fania All Stars: Palladium Ballroom</h3>
+            <p>Original handbill from the legendary salsa concerts that defined a generation.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="oral">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-3 ai-audio"></div>
+            <span class="ai-type-badge">Oral History</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">Reading, PA</span>
+              <span class="ai-date">2023</span>
+            </div>
+            <h3>Doña Carmen: The Corner Store Years</h3>
+            <p>52 minutes with a Dominican elder who ran a bodega in Reading for three decades.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="menus">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-4"></div>
+            <span class="ai-type-badge">Menus</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">North Philadelphia</span>
+              <span class="ai-date">c. 1990</span>
+            </div>
+            <h3>La Isla Bodega: Menu &amp; Price List</h3>
+            <p>Original handwritten menu from a beloved North Philly bodega.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="clubs">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-5"></div>
+            <span class="ai-type-badge">Social Clubs</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">New York / Bronx</span>
+              <span class="ai-date">c. 1980</span>
+            </div>
+            <h3>Ghana Union NYC: Founding Documents</h3>
+            <p>Constitution and membership rolls from one of the first Ghanaian social clubs in the United States.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="music">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-1"></div>
+            <span class="ai-type-badge">Music Scenes</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">Philadelphia</span>
+              <span class="ai-date">c. 1978–1992</span>
+            </div>
+            <h3>Philly Salsa: The Club Years</h3>
+            <p>Photographs and flyers documenting Philadelphia's salsa and Latin soul club circuit.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="botanica">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-2"></div>
+            <span class="ai-type-badge">Botanicas</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">North Philadelphia</span>
+              <span class="ai-date">c. 1995–2010</span>
+            </div>
+            <h3>Botanica San Miguel: A Living Archive</h3>
+            <p>A documentation of one of North Philly's oldest Afro-Caribbean spiritual supply shops.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="family">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-3"></div>
+            <span class="ai-type-badge">Family Albums</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">Haitian Philadelphia</span>
+              <span class="ai-date">c. 1983–1998</span>
+            </div>
+            <h3>The Desrosiers Family: From Port-au-Prince to Germantown</h3>
+            <p>Four decades of a Haitian-American family, documented in photographs.</p>
+          </div>
+        </div>
+
+        <div class="archive-item" data-type="events">
+          <div class="ai-img-wrap">
+            <div class="ai-img-placeholder ai-tone-4"></div>
+            <span class="ai-type-badge">Community Events</span>
+          </div>
+          <div class="ai-body">
+            <div class="ai-meta">
+              <span class="ai-community">New York &amp; Philadelphia</span>
+              <span class="ai-date">1990s</span>
+            </div>
+            <h3>Caribbean Day: The Block Party Archives</h3>
+            <p>Photographs and ephemera from Caribbean Day celebrations and block parties across the U.S.</p>
+          </div>
+        </div>
+
+        <!-- Add More Archive Items Below -->
+        <!-- Copy one .archive-item block and edit the content -->
+
+      </div>
+
+      <!-- Submit to Archive CTA -->
+      <div class="archive-submit">
+        <div class="as-inner">
+          <div class="as-text">
+            <h2>Submit to the Archive</h2>
+            <p>Do you have photographs, flyers, menus, family albums, recordings, or documents from Caribbean, Afro-Latino, or African diasporic community life in the U.S.? We want to preserve them.</p>
+          </div>
+          <a href="mailto:archive@karibena.com" class="btn-primary">Submit Materials →</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">KARIB<span>E</span>ÑA<span class="logo-star">✶</span></div>
+        <p>African Diasporic<br>Cultural Newsroom</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <a href="stories.html">Stories</a>
+        <a href="archive.html">Archive</a>
+        <a href="communities.html">Communities</a>
+        <a href="events.html">Events</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get Involved</h4>
+        <a href="#">Submit a Story</a>
+        <a href="#">Collaborate</a>
+        <a href="#">Partner</a>
+        <a href="index.html#newsletter">Newsletter</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="X / Twitter">𝕏</a>
+          <a href="#" aria-label="TikTok">TK</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="Email">✉</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 KaribeÑO Media. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/archive.js"></script>
+</body>
+</html>
